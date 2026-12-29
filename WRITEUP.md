@@ -27,6 +27,8 @@ The raw files are in this repository with their hashes. We didn't execute any of
 
 ## 1. How the dead drop works
 
+We started from the loader that PolinRider plants in infected repositories. The files are in [`loader/`](loader/), with notes on how they decode.
+
 OpenSourceMalware calls this technique [NullReceiver](https://opensourcemalware.com/blog/nullreceiver-dprk-c2-technique). There's no domain name involved. The loader finds the operator wallet's most recent transaction and reads the **`to` field as IP addresses**:
 
 ```
@@ -58,7 +60,7 @@ Most heartbeats are about **1,000 blocks apart (roughly 3 h 20 min)**, so a chan
 - Our export shows only **three** incoming transfers: 0.0207 ETH from `0x4E5B2e1d…` (14 Oct), 0.06 ETH from `0xf97062cb…` (11 Nov) and 0.0000119 ETH of dust from `0x6a38b82d…` (21 Dec). The first two senders look like bot wallets with heavy DeFi activity, not exchange withdrawal addresses.
 - The heartbeats start on 4 September, before the first of those transfers. The wallet's original gas money must have come from somewhere our export doesn't show.
 
-The second wallet, `0x87eeaf7a915e82e91c206a8d27621ae8f63eb1da`, works differently. It received 0.002 ETH from `0x33faa2f2…` on 27 November. Its second transaction, `0x1f2f7d0d524556dc49d015d596e607b3d966e1442f46e0acd94f0ec3ee315af7` (28 Nov), carries a **21,267-byte JavaScript stage in its calldata**. The Python loader (`utils/session.py`) fetches and runs that stage straight from the chain. We saved a copy of it too.
+The second wallet, `0x87eeaf7a915e82e91c206a8d27621ae8f63eb1da`, works differently. It received 0.002 ETH from `0x33faa2f2…` on 27 November. Its second transaction, `0x1f2f7d0d524556dc49d015d596e607b3d966e1442f46e0acd94f0ec3ee315af7` (28 Nov), carries a **21,267-byte JavaScript stage in its calldata**. The Python loader ([`utils/session.py`](loader/utils-session.py.txt)) fetches and runs that stage straight from the chain. We saved a copy of it too.
 
 ## 3. What we took off the server
 

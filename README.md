@@ -1,6 +1,6 @@
 # PolinRider live capture (23/12/2026)
 
-> ⚠️ **WARNING: `artifacts/` contains real, working malicious code.** These are not samples we wrote or defanged; they are the JavaScript and Python files we downloaded from the attackers' server and the blockchain. They are built to steal passwords, crypto wallets and SSH keys, and to stay on your machine.
+> ⚠️ **WARNING: `artifacts/` and `loader/` contain real, working malicious code.** These are not samples we wrote or defanged; they are the JavaScript and Python files we found in an infected repository or downloaded from the attackers' server and the blockchain. They are built to steal passwords, crypto wallets and SSH keys, and to stay on your machine.
 >
 > **Do not run, import or `eval` any of these files.** If you need to analyse them, use an isolated sandbox with no personal data or credentials in it.
 
@@ -16,6 +16,7 @@ This repository has the captured files, their hashes, the IOCs, detection rules 
 | path | what |
 |---|---|
 | [`WRITEUP.md`](WRITEUP.md) | the full write-up |
+| [`loader/`](loader/) | the malicious code from an infected repository that led us to the wallets and the server |
 | [`artifacts/`](artifacts/) | the 9 captured files and `MANIFEST.sha256` |
 | [`iocs/`](iocs/) | `iocs.json` / `iocs.csv`: wallets, IPs, paths, keys, markers |
 | [`wallet-history/`](wallet-history/) | all 589 unique transactions (`txs.csv`) |

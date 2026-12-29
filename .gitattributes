@@ -3,3 +3,5 @@ artifacts/*.js binary
 artifacts/*.py binary
 artifacts/*.txt binary
 artifacts/MANIFEST.sha256 text eol=lf
+loader/*.txt binary
+loader/MANIFEST.sha256 text eol=lf
