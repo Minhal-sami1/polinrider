@@ -1,0 +1,37 @@
+type,value,context
+wallet,0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3,operator wallet / JS dead drop
+wallet,0x87eeaf7a915e82e91c206a8d27621ae8f63eb1da,python dead drop (on-chain JS stage)
+wallet,0x4E5B2e1dc63F6b91cb6Cd759936495434C7e972F,funder
+wallet,0xf97062cb1B6FFa18b88e9Faea373Ed288a87Ecd0,funder
+wallet,0x6a38b82d64b51183AA702C0e49181F79b1DE209b,funder (dust)
+wallet,0x33faa2f2fc998c9d9eaddf84d7ef1e15763ce953,funder of python dead drop
+ip,166.88.134.75,"C2 2026-09-04..2026-09-12 (61 heartbeats) Evoxt (AS149440, London)"
+ip,103.179.143.219,"C2 2026-10-14..2026-10-16 (28 heartbeats) Evoxt (AS149440, London)"
+ip,23.27.13.72,"C2 2026-10-14..2026-10-14 (1 heartbeats) Evoxt (AS149440, London)"
+ip,95.135.181.151,"C2 2026-10-16..2026-11-12 (194 heartbeats) Virtuo.Host (AS399486, Paris)"
+ip,95.135.181.84,"C2 2026-11-12..2026-12-09 (195 heartbeats) Virtuo.Host (AS399486, Paris)"
+ip,95.135.181.103,"C2 2026-12-10..2026-12-24 (107 heartbeats) Virtuo.Host (AS399486, Paris)"
+path,/0x/cls,C2 endpoint
+path,/0x/ls,C2 endpoint
+path,/0x/clb,C2 endpoint
+path,/0x/cb,C2 endpoint
+path,/0x/js,C2 endpoint
+path,/0x/npm-migrate,C2 endpoint
+path,/$/boot,C2 endpoint
+path,/$/1,C2 endpoint
+path,/u/e,C2 endpoint
+path,/u/f,C2 endpoint
+path,/snv,C2 endpoint
+path,/verify-human/{channel},C2 endpoint
+path,/socket.io/,C2 endpoint
+header,Sec-V: A8-nVV,campaign header sent by loader
+header,id: <hostname>$<user>,boot header
+marker,helloipbot!!,string marker
+marker,/*RS260605*/,string marker
+marker,/*M260630A*/,string marker
+marker,/*NPM_WS_SHIM*/,string marker
+xor_key,cls_clb_cb,"q4FZkxX{!h,Sr3=@"
+xor_key,ls,y-p_>d$0B&@^1aQk
+xor_key,boot,ThZG+0jfXE6VAGOJ
+hostname,WIN-NIH6BJQDDFR,"C2 host (Windows Server 2022, build 20348)"
+host,95.135.181.103,C2 IP (current; since 2026-12-10)

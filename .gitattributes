@@ -1,0 +1,5 @@
+* text=auto eol=lf
+artifacts/*.js binary
+artifacts/*.py binary
+artifacts/*.txt binary
+artifacts/MANIFEST.sha256 text eol=lf

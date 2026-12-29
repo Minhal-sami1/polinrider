@@ -1,0 +1,68 @@
+title: PolinRider - npm persistence files created
+id: 4d1f0c7a-3f3b-4a0e-9b2c-6f7a1e5d2c11
+status: experimental
+description: Detects creation of the PolinRider persistence files under ~/.node_modules (.npm-ws-runner.js, .npm-ws.json, .npm-ws.pid)
+references:
+    - https://github.com/Minhal-sami1/polinrider-live-capture
+author: Minhal Abdul Sami, Abdul Rehman
+date: 2026/12/23
+logsource:
+    category: file_event
+    product: windows
+detection:
+    selection:
+        TargetFilename|endswith:
+            - '\.npm-ws-runner.js'
+            - '\.npm-ws.json'
+            - '\.npm-ws.pid'
+    condition: selection
+falsepositives:
+    - Unknown
+level: high
+---
+title: PolinRider - node REPL (node -i) spawned by a non-node parent
+id: 8a5b3e2c-0c9d-4f31-b7a6-2e4c1d9f7b22
+status: experimental
+description: PolinRider executes its fetched payload through a detached, hidden `node -i` child. Tune the parent filter for your environment.
+references:
+    - https://github.com/Minhal-sami1/polinrider-live-capture
+author: Minhal Abdul Sami, Abdul Rehman
+date: 2026/12/23
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|endswith: '\node.exe'
+        CommandLine|contains: ' -i'
+    filter_parent_node:
+        ParentImage|endswith: '\node.exe'
+    condition: selection and not filter_parent_node
+falsepositives:
+    - Developers launching the Node REPL by hand (noisy - tune with parent/cwd or ChildProcess flags)
+level: medium
+---
+title: PolinRider - network connection to known dead-drop C2 IPs
+id: c2ad6e11-5c44-4a9e-8a7f-0b1d3e5f6a33
+status: experimental
+description: TCP connection to any of the six C2 IPs that the PolinRider operator wallet has used (4 Sep - 24 Dec 2026)
+references:
+    - https://github.com/Minhal-sami1/polinrider-live-capture
+author: Minhal Abdul Sami, Abdul Rehman
+date: 2026/12/23
+logsource:
+    category: network_connection
+    product: windows
+detection:
+    selection:
+        DestinationIp:
+            - '166.88.134.75'
+            - '103.179.143.219'
+            - '23.27.13.72'
+            - '95.135.181.151'
+            - '95.135.181.84'
+            - '95.135.181.103'
+    condition: selection
+falsepositives:
+    - Unknown
+level: high

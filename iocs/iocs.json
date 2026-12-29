@@ -1,0 +1,148 @@
+{
+  "campaign": {
+    "name": "PolinRider",
+    "aka": [
+      "NullReceiver",
+      "Contagious Interview cluster (public reporting)"
+    ],
+    "captured_utc": "2026-12-23",
+    "first_heartbeat_utc": "2026-09-04T05:18:35Z",
+    "latest_heartbeat_utc": "2026-12-24T18:24:35Z",
+    "latest_heartbeat_block": 26702000,
+    "source": "https://github.com/Minhal-sami1/polinrider-live-capture"
+  },
+  "wallets": [
+    {
+      "role": "operator wallet / JS dead drop",
+      "address": "0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3",
+      "heartbeat_txs": 586,
+      "incoming_txs": 3,
+      "active": "2026-09-04..2026-12-24"
+    },
+    {
+      "role": "python dead drop (on-chain JS stage)",
+      "address": "0x87eeaf7a915e82e91c206a8d27621ae8f63eb1da",
+      "note": "tx 0x1f2f7d0d524556dc49d015d596e607b3d966e1442f46e0acd94f0ec3ee315af7 carries a 21,267-byte JS stage in calldata"
+    },
+    {
+      "role": "funder of operator wallet",
+      "address": "0x4E5B2e1dc63F6b91cb6Cd759936495434C7e972F",
+      "note": "0.0206706 ETH, 2026-10-14T01:47:35Z"
+    },
+    {
+      "role": "funder of operator wallet",
+      "address": "0xf97062cb1B6FFa18b88e9Faea373Ed288a87Ecd0",
+      "note": "0.06 ETH, 2026-11-11T03:34:35Z"
+    },
+    {
+      "role": "funder (dust)",
+      "address": "0x6a38b82d64b51183AA702C0e49181F79b1DE209b",
+      "note": "0.0000119053 ETH, 2026-12-21T03:14:47Z"
+    },
+    {
+      "role": "funder of python dead drop",
+      "address": "0x33faa2f2fc998c9d9eaddf84d7ef1e15763ce953",
+      "note": "0.002 ETH, 2026-11-27T20:49:47Z"
+    }
+  ],
+  "c2_ips": [
+    {
+      "ip": "166.88.134.75",
+      "first_seen_utc": "2026-09-04 05:18:35",
+      "last_seen_utc": "2026-09-12 11:21:23",
+      "heartbeat_txs": 61,
+      "provider": "Evoxt (AS149440, London)"
+    },
+    {
+      "ip": "103.179.143.219",
+      "first_seen_utc": "2026-10-14 01:52:11",
+      "last_seen_utc": "2026-10-16 02:07:47",
+      "heartbeat_txs": 28,
+      "provider": "Evoxt (AS149440, London)"
+    },
+    {
+      "ip": "23.27.13.72",
+      "first_seen_utc": "2026-10-14 04:52:35",
+      "last_seen_utc": "2026-10-14 04:52:35",
+      "heartbeat_txs": 1,
+      "provider": "Evoxt (AS149440, London)"
+    },
+    {
+      "ip": "95.135.181.151",
+      "first_seen_utc": "2026-10-16 05:00:23",
+      "last_seen_utc": "2026-11-12 22:57:47",
+      "heartbeat_txs": 194,
+      "provider": "Virtuo.Host (AS399486, Paris)"
+    },
+    {
+      "ip": "95.135.181.84",
+      "first_seen_utc": "2026-11-12 23:44:23",
+      "last_seen_utc": "2026-12-09 23:49:11",
+      "heartbeat_txs": 195,
+      "provider": "Virtuo.Host (AS399486, Paris)"
+    },
+    {
+      "ip": "95.135.181.103",
+      "first_seen_utc": "2026-12-10 00:11:47",
+      "last_seen_utc": "2026-12-24 18:24:35",
+      "heartbeat_txs": 107,
+      "provider": "Virtuo.Host (AS399486, Paris)"
+    }
+  ],
+  "c2_host": {
+    "ip": "95.135.181.103",
+    "hostname": "WIN-NIH6BJQDDFR",
+    "os": "Windows Server 2022 (build 10.0.20348)",
+    "ports": {
+      "80": "nginx 1.31.4 (Express + Socket.IO)",
+      "443": "Node.js Express (plain HTTP)",
+      "3389": "RDP / NLA (ms-wbt-server)"
+    },
+    "socketio": "GET /socket.io/?EIO=4&transport=polling -> 200 (no auth)",
+    "asn": "AS399486 Virtuo.Host (Paris, FR)"
+  },
+  "paths": [
+    "/0x/cls",
+    "/0x/ls",
+    "/0x/clb",
+    "/0x/cb",
+    "/0x/js",
+    "/0x/npm-migrate",
+    "/$/boot",
+    "/$/1",
+    "/u/e",
+    "/u/f",
+    "/snv",
+    "/verify-human/{channel}",
+    "/socket.io/"
+  ],
+  "http": {
+    "campaign_header": "Sec-V: A8-nVV",
+    "boot_header": "id: <hostname>$<user>",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "transport": "plain HTTP on port 443 (nginx on :80 fronts Express + Socket.IO)"
+  },
+  "xor_keys": {
+    "cls_clb_cb": "q4FZkxX{!h,Sr3=@",
+    "ls": "y-p_>d$0B&@^1aQk",
+    "boot": "ThZG+0jfXE6VAGOJ",
+    "string_table_cls": "0x34 (byte XOR)"
+  },
+  "markers": [
+    "helloipbot!!",
+    "/*RS260605*/",
+    "/*M260630A*/",
+    "/*NPM_WS_SHIM*/"
+  ],
+  "host_artifacts": [
+    "~/.node_modules/.npm-ws.json",
+    "~/.node_modules/.npm-ws-runner.js",
+    "~/.node_modules/.npm-ws.pid",
+    "npm/lib/cli.js patch (/*M260630A*/)",
+    "npm-cli.js shim (/*NPM_WS_SHIM*/)",
+    ".vscode/ini",
+    ".vscode/tasks.json (workspace:run-ini / workspace:on-folder-open)",
+    "utils/session.py",
+    "utils/transport.py (empty)"
+  ]
+}
