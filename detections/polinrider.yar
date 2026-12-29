@@ -1,6 +1,6 @@
 /*
    PolinRider rules, 23/12/2026
-   https://github.com/Minhal-sami1/polinrider-live-capture
+   https://github.com/Minhal-sami1/polinrider
 */
 
 import "hash"
@@ -11,7 +11,7 @@ rule PolinRider_LiveCapture_Artifacts_2026_12_23
         description = "Exact files captured live from PolinRider's C2 on 2026-12-23 (SHA-256)"
         author      = "Minhal Abdul Sami, Abdul Rehman"
         date        = "2026-12-23"
-        reference   = "https://github.com/Minhal-sami1/polinrider-live-capture"
+        reference   = "https://github.com/Minhal-sami1/polinrider"
         sha256      = "cls dc45f264c338c024b67c666cea25ffb247e0e4261cf40af6a4ddd2627ccc722f; ls 228f3c5924325161c398a6c2b66334397b850b6d9248fd1a6ccd65ba1b567eda; clb 42335b1f9392ad306eefa6529987ea61c0763c597eaa0ff449092a438d2971c1; inz 3bdf6e07bd7dabaf1d00fe9e7338ca5446dee9d55c802015922e1319e8da946a; npm-migrate c78d2fc2020fb9445958be0c3da53c18c83a40d7d7d186cc974b109d13279598; boot a4a9426cea9670d1acc19f263f874fb486c8650540392a517f2d431f0ce94609; python-wrapper b0ecee6f7a977129dc7da1e41499e4c44aee4dbaaba5a7f808d33dc4e49f8434; python-stage 63bfed0df3e2e4535bf0e0553310453f48473f764a8c85aac4569ae25e33cbd0; chain-0x87ee fa7d97d3e52e4cfd24fb85cbb35f6447c7aa5b40f73f825d312ca9375fd24f67"
     condition:
         hash.sha256(0, filesize) == "dc45f264c338c024b67c666cea25ffb247e0e4261cf40af6a4ddd2627ccc722f" or
@@ -31,7 +31,7 @@ rule PolinRider_Markers_2026_12
         description = "PolinRider markers, dead-drop wallet key, XOR keys and path strings observed in live stages"
         author      = "Minhal Abdul Sami, Abdul Rehman"
         date        = "2026-12-23"
-        reference   = "https://github.com/Minhal-sami1/polinrider-live-capture"
+        reference   = "https://github.com/Minhal-sami1/polinrider"
         tlp         = "WHITE"
     strings:
         $hello = "helloipbot!!" ascii wide
@@ -55,7 +55,7 @@ rule PolinRider_VSCode_Task_Persistence
         description = "VS Code/Cursor folderOpen task running a bundled .vscode/ini through node (PolinRider initial-access pattern)"
         author      = "Minhal Abdul Sami, Abdul Rehman"
         date        = "2026-12-23"
-        reference   = "https://github.com/Minhal-sami1/polinrider-live-capture"
+        reference   = "https://github.com/Minhal-sami1/polinrider"
     strings:
         $a = "\"runOn\"" ascii
         $b = "folderOpen" ascii

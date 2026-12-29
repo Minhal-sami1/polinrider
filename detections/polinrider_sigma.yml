@@ -3,7 +3,7 @@ id: 4d1f0c7a-3f3b-4a0e-9b2c-6f7a1e5d2c11
 status: experimental
 description: Detects creation of the PolinRider persistence files under ~/.node_modules (.npm-ws-runner.js, .npm-ws.json, .npm-ws.pid)
 references:
-    - https://github.com/Minhal-sami1/polinrider-live-capture
+    - https://github.com/Minhal-sami1/polinrider
 author: Minhal Abdul Sami, Abdul Rehman
 date: 2026/12/23
 logsource:
@@ -25,7 +25,7 @@ id: 8a5b3e2c-0c9d-4f31-b7a6-2e4c1d9f7b22
 status: experimental
 description: PolinRider executes its fetched payload through a detached, hidden `node -i` child. Tune the parent filter for your environment.
 references:
-    - https://github.com/Minhal-sami1/polinrider-live-capture
+    - https://github.com/Minhal-sami1/polinrider
 author: Minhal Abdul Sami, Abdul Rehman
 date: 2026/12/23
 logsource:
@@ -47,7 +47,7 @@ id: c2ad6e11-5c44-4a9e-8a7f-0b1d3e5f6a33
 status: experimental
 description: TCP connection to any of the six C2 IPs that the PolinRider operator wallet has used (4 Sep - 24 Dec 2026)
 references:
-    - https://github.com/Minhal-sami1/polinrider-live-capture
+    - https://github.com/Minhal-sami1/polinrider
 author: Minhal Abdul Sami, Abdul Rehman
 date: 2026/12/23
 logsource:

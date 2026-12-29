@@ -49,7 +49,7 @@ This repository has the captured files, their hashes, the IOCs, detection rules 
 
 ## Cite
 
-> Minhal Abdul Sami and Abdul Rehman. *PolinRider live capture (23 Dec 2026).* GitHub. https://github.com/Minhal-sami1/polinrider-live-capture
+> Minhal Abdul Sami and Abdul Rehman. *PolinRider live capture (23 Dec 2026).* GitHub. https://github.com/Minhal-sami1/polinrider
 
 ## License
 
